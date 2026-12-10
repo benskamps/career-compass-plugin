@@ -88,7 +88,7 @@ Once the fit check is done, it carries the whole search:
 - **Weigh an offer** against your own targets, and get the two or three points worth
   negotiating, with wording.
 - **Turn your git history into résumé evidence:** with the full version, ask "Look at
-  my project in ~/code/my-app and tell me what I can honestly claim on my résumé." It reads
+  my project in my-app and tell me what I can honestly claim on my résumé." It reads
   that project's git history on your computer, reports what you measurably did there with
   the command behind each number, and asks what the log can't know before drafting a bullet.
 - **Handle the rest:** recruiter emails, rejections, interview debriefs, application form
