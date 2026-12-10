@@ -9,6 +9,14 @@ verdict (strong, stretch, or long shot), each of the posting's must-haves matche
 evidence from your background, and the top two gaps with how to address them in your
 application. You'll know whether to apply and what to fix first. No setup, no account.
 
+## Try it in Claude, nothing to install
+
+**[Open the Career Compass app](https://claude.ai/artifact/Hb7n1y5mGbPC7kFw4x8GVM)**. It's one
+page in Claude that runs the same tools and skills. If the page asks, choose **Make your own**
+to get a private copy under your own Claude account that starts empty. The app has no web
+search, and checking your inbox needs Gmail or Microsoft 365 connected in Claude or the
+emails pasted in.
+
 ## Get it
 
 In the Claude app or on claude.ai, open **Customize → Plugins**, search for
@@ -80,7 +88,7 @@ Once the fit check is done, it carries the whole search:
 - **Weigh an offer** against your own targets, and get the two or three points worth
   negotiating, with wording.
 - **Turn your git history into résumé evidence:** with the full version, ask "Look at
-  my project in ~/code/my-app and tell me what I can honestly claim on my résumé." It reads
+  my project in my-app and tell me what I can honestly claim on my résumé." It reads
   that project's git history on your computer, reports what you measurably did there with
   the command behind each number, and asks what the log can't know before drafting a bullet.
 - **Handle the rest:** recruiter emails, rejections, interview debriefs, application form
