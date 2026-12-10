@@ -9,6 +9,14 @@ verdict (strong, stretch, or long shot), each of the posting's must-haves matche
 evidence from your background, and the top two gaps with how to address them in your
 application. You'll know whether to apply and what to fix first. No setup, no account.
 
+## Try it in Claude, nothing to install
+
+**[Open the Career Compass app](https://claude.ai/artifact/Hb7n1y5mGbPC7kFw4x8GVM)**. It's one
+page in Claude that runs the same tools and skills. If the page asks, choose **Make your own**
+to get a private copy under your own Claude account that starts empty. The app has no web
+search, and checking your inbox needs Gmail or Microsoft 365 connected in Claude or the
+emails pasted in.
+
 ## Get it
 
 In the Claude app or on claude.ai, open **Customize → Plugins**, search for
