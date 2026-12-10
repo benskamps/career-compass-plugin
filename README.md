@@ -16,6 +16,8 @@ page in Claude that runs the same tools and skills. If the page asks, choose **M
 to get a private copy under your own Claude account that starts empty. The app has no web
 search, and checking your inbox needs Gmail or Microsoft 365 connected in Claude or the
 emails pasted in.
+It runs in Claude on the web or the desktop app. Claude's iPhone and Android apps can't run
+it yet.
 
 ## Get it
 
