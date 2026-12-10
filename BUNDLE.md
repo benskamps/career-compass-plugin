@@ -1,6 +1,6 @@
 # Where this plugin comes from
 
-Built from [v2.16.1 in career-compass-mcp](https://github.com/benskamps/career-compass-mcp/tree/3c2d9c7bb2fa45261b4844a47f172fc289edfdbc).
+Built from [v2.17.1 in career-compass-mcp](https://github.com/benskamps/career-compass-mcp/tree/5cd1713f5eea32287a679efd77113f1bb9c95558).
 
 - The plugin is skills only: `skills/`, the icon, the manifest, LICENSE and the privacy
   policy. There is no MCP server, no `.mcp.json`, and no program that runs on your
