@@ -181,11 +181,12 @@ back up, or delete.
 
 ## Source
 
-The skills are copied unmodified from
-[career-compass-mcp](https://github.com/benskamps/career-compass-mcp) v2.17.1.
-`BUNDLE.md` says which commit and how to rebuild it. CI checks every rebuilt bundle with
-`claude plugin validate --strict` before opening a pull request.
+The skills come from
+[career-compass-mcp](https://github.com/benskamps/career-compass-mcp) v2.17.1, with the
+full version's setup notes left out. `BUNDLE.md` says which commit and how it was built.
+This repository holds only the plugin's own files, so it has no build scripts or CI of its
+own; the bundle is built in career-compass-mcp.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE.txt).

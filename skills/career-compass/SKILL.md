@@ -41,9 +41,8 @@ Cowork), their Career Compass card lives there as a file you read before your fi
   to the next session (kept in this folder when you can write files here), and that the full
   version, which keeps their whole history and every application on their computer, installs
   in Claude Code with `/plugin marketplace add benskamps/career-compass-mcp` and then
-  `/plugin install career-compass@career-compass` (it needs Node.js 22 or newer). If they
-  already installed that one, `node --version` checks the most common reason it didn't
-  start. Don't tell them to use Claude Code or Cowork: they are already there.
+  `/plugin install career-compass@career-compass` (its README lists what it needs). Don't
+  tell them to use Claude Code or Cowork: they are already there.
 
 Either way, don't repeat the note in later replies, and never present your own work as a
 tool's output.
