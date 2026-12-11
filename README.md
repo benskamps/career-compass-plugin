@@ -182,7 +182,7 @@ back up, or delete.
 ## Source
 
 The skills come from
-[career-compass-mcp](https://github.com/benskamps/career-compass-mcp) v2.17.1, with the
+[career-compass-mcp](https://github.com/benskamps/career-compass-mcp) v2.17.2, with the
 full version's setup notes left out. `BUNDLE.md` says which commit and how it was built.
 This repository holds only the plugin's own files, so it has no build scripts or CI of its
 own; the bundle is built in career-compass-mcp.
