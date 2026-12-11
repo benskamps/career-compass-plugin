@@ -30,16 +30,11 @@ In the Claude app or on claude.ai, open **Customize → Plugins**, search for
 | **Claude Code** and **Cowork** | The same skills, plus the slash commands below. This version saves nothing between sessions. |
 
 **Want it to remember you?** The full version adds a local server that keeps your career
-history and every application as files on your computer. In Claude Code:
-
-```
-/plugin marketplace add benskamps/career-compass-mcp
-/plugin install career-compass@career-compass
-```
-
-It needs **Node.js 22 or newer**. The directory version is skills only because the
-directory accepts plugins that run a program on your computer only from verified
-organizations.
+history and every application as files on your computer. It is a separate Career Compass
+plugin for Claude Code, and the
+[career-compass-mcp README](https://github.com/benskamps/career-compass-mcp#readme) says
+how to install it. The directory version is skills only because the directory accepts
+plugins that run a program on your computer only from verified organizations.
 
 ## Try it now
 
