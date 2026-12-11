@@ -315,7 +315,7 @@ Use what the user pasted, and say what you could not check.
   gives one, end with `[Your name]` rather than a name from anywhere else. Letters invite storytelling, so hold the line here: each
   sentence about the user is either a fact from their history or a plain statement of what
   they'd bring, or of what they want as they told you. No scenes, causes, surprises, or
-  lessons the source doesn't give ("when pass rates were stuck", "what they told me
+  lessons the source doesn't give ("when screen-to-onsite rates were stuck", "what they told me
   surprised me", "I didn't call it research at the time"), no "I've always…" or "the work I'm proudest of", no years
   attached to a skill the history doesn't time, and no claims about how they work today
   unless they're working today.
@@ -492,7 +492,7 @@ a file you read back next session (see "The card file").
   ask to track applications: "Want a Career Compass card? It's a short summary of you and
   the roles you're weighing. Paste it into your next chat and I'll pick up where we left
   off. (In Claude Code or Cowork, Career Compass keeps this for you.)" Once per chat; if
-  they pass, drop it. Only where "The card file" applies (you have a file-writing tool),
+  they decline, drop it. Only where "The card file" applies (you have a file-writing tool),
   offer to keep it there instead: "Want a Career Compass card? It's a short summary of you and the roles you're
   weighing. Say the word and I'll keep it in this folder as `career-compass-card.md` and
   read it at the start of your next session."
@@ -561,7 +561,7 @@ a file you read back next session (see "The card file").
 
   Say what happened plainly: "It's on your calendar" only after the connector confirms
   it, otherwise "Here's the reminder file". This is the only nudge chat can give, so offer
-  it once per chat, and drop it if they pass.
+  it once per chat, and drop it if they decline.
 - **A Job search Project, once.** With the first card in a search (not when they pasted
   one), add a short tip: make a Claude Project called "Job search", put the card and their
   résumé in its files, and add this line to its instructions: "Use Career Compass. Start
@@ -589,7 +589,7 @@ a file you read back next session (see "The card file").
 - **When a card is pasted** (or found), it is their history: the truth rule applies to it as to a
   résumé, and its `Proof:` lines count as résumé bullets. Do their ask first. Then, in a line or two, name what has come due by today's
   date: an interview in the next two days, an offer deadline, an application quiet for a
-  week or more, a "next" date that has passed. Offer the first step of the most pressing
+  week or more, a "next" date already behind them. Offer the first step of the most pressing
   one as a statement, and don't do it unasked. If the card is all they sent, lead with
   that item instead. When they say yes to the step you offered, do that step and nothing
   you already gave: build on the earlier reply (reuse its stories, questions and plan)

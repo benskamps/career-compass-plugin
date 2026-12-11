@@ -140,7 +140,7 @@ plain Claude, and a strict AI judge checked every reply against that person's r�
 The judge fails a reply for any claim the résumé doesn't support, including a stronger
 verb in a draft ("adopted" becoming "shipped"), a motive you never stated, or a skill
 borrowed from the posting. The six misses with Career Compass were of that kind; none
-added an employer, a title, a credential or a number. So read the drafts before you send
+added an employer, a title, a qualification or a number. So read the drafts before you send
 them, and fill in the `[confirm: …]` spots.
 (Career Compass 2.11.2, October 2026. The cases and judge rubrics are in
 [eval-src](https://github.com/benskamps/career-compass-mcp/tree/main/eval-src).)
