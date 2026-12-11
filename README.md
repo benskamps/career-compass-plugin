@@ -140,7 +140,7 @@ plain Claude, and a strict AI judge checked every reply against that person's r�
 The judge fails a reply for any claim the résumé doesn't support, including a stronger
 verb in a draft ("adopted" becoming "shipped"), a motive you never stated, or a skill
 borrowed from the posting. The six misses with Career Compass were of that kind; none
-added an employer, a title, a credential or a number. So read the drafts before you send
+added an employer, a title, a qualification or a number. So read the drafts before you send
 them, and fill in the `[confirm: …]` spots.
 (Career Compass 2.11.2, October 2026. The cases and judge rubrics are in
 [eval-src](https://github.com/benskamps/career-compass-mcp/tree/main/eval-src).)
@@ -181,11 +181,12 @@ back up, or delete.
 
 ## Source
 
-The skills are copied unmodified from
-[career-compass-mcp](https://github.com/benskamps/career-compass-mcp) v2.17.1.
-`BUNDLE.md` says which commit and how to rebuild it. CI checks every rebuilt bundle with
-`claude plugin validate --strict` before opening a pull request.
+The skills come from
+[career-compass-mcp](https://github.com/benskamps/career-compass-mcp) v2.17.2, with the
+full version's setup notes left out. `BUNDLE.md` says which commit and how it was built.
+This repository holds only the plugin's own files, so it has no build scripts or CI of its
+own; the bundle is built in career-compass-mcp.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE.txt).
